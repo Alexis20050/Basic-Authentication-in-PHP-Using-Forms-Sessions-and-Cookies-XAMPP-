@@ -1,0 +1,139 @@
+/* style.css - Facebook-inspired simple theme */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+h2 {
+    text-align: center;
+    color: #1c1e21;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: normal;
+    border-bottom: none;
+}
+
+label {
+    display: block;
+    color: #606770;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: #f5f6f7;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+    border-color: #1877f2;
+    outline: none;
+    background-color: white;
+}
+
+input[type="submit"] {
+    background-color: #1877f2;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.2s;
+}
+
+input[type="submit"]:hover {
+    background-color: #166fe5;
+}
+
+.error {
+    background-color: #ffebe8;
+    border: 1px solid #dd3c10;
+    color: #dd3c10;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.dashboard-info {
+    background-color: #f5f6f7;
+    padding: 16px;
+    border-radius: 6px;
+    margin: 20px 0;
+    border: 1px solid #dddfe2;
+}
+
+.dashboard-info p {
+    margin: 8px 0;
+    color: #1c1e21;
+}
+
+.dashboard-info strong {
+    color: #1877f2;
+}
+
+a {
+    color: #1877f2;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.logout-link {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.logout-link a {
+    background-color: #e4e6eb;
+    color: #1c1e21;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.logout-link a:hover {
+    background-color: #d8dadf;
+    text-decoration: none;
+}
+
+.note {
+    text-align: center;
+    color: #606770;
+    font-size: 12px;
+    margin-top: 20px;
+}
